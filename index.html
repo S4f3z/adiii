@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Day Flip Book 💕</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background Hearts -->
+  <div class="hearts-background">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+  </div>
+
+  <!-- Header Section -->
+  <div id="headline-container">
+    <div id="shine">Happy Valentine's Day 💞</div>
+    <p class="subtitle">Our Picture Together</p>
+  </div>
+
+  <!-- Navigation Controls -->
+  <div class="controls">
+    <button id="prevBtn" class="nav-btn">
+      <span>←</span>
+    </button>
+    <span class="counter"><span id="currentPage">1</span> / <span id="totalPages">5</span></span>
+    <button id="nextBtn" class="nav-btn">
+      <span>→</span>
+    </button>
+  </div>
+
+  <!-- Flip Book Gallery -->
+  <div class="flipbook-container">
+    <div class="flipbook">
+      <div class="page active" data-page="1">
+        <div class="page-content">
+          <img src="1.jpg" alt="Memory 1">
+          <div class="caption">
+            <h3>I</h3>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page" data-page="2">
+        <div class="page-content">
+          <img src="2.jpg" alt="Memory 2">
+          <div class="caption">
+            <h3>LOVE</h3>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page" data-page="3">
+        <div class="page-content">
+          <img src="3.jpg" alt="Memory 3">
+          <div class="caption">
+            <h3>YOU</h3>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page" data-page="4">
+        <div class="page-content">
+          <img src="4.jpg" alt="Memory 4">
+          <div class="caption">
+            <h3>SO MUCH</h3>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page" data-page="5">
+        <div class="page-content">
+          <img src="5.jpg" alt="Memory 5">
+          <div class="caption">
+            <h3>FOREVER & ALWAYS💖✨</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Love Message -->
+  <div class="love-message">
+    <p>"Haram is haram, pero lab tika labhag mao rani akong mahatag nimoo💖✨"</p>
+  </div>
+
+  <!-- Special Surprise Button (appears after viewing all photos) -->
+  <div id="surpriseButton" class="surprise-button hidden">
+    <a href="flowers.html" class="surprise-link">
+      <span class="surprise-text">🌹 Click Here For Your Surprise! 🌹</span>
+    </a>
+  </div>
+
+  <!-- Instructions -->
+  <div class="instructions">
+    <p>💡 Click the arrows or swipe to flip through our memories</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
